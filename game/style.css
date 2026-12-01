@@ -1,0 +1,42 @@
+/* Starfall Harvest — page chrome. The game itself is drawn on the canvas;
+   this file only centers it on a deep indigo page and keeps it responsive. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #05051a;
+  overflow: hidden;
+}
+
+body {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #f2f0ff;
+}
+
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(ellipse at 50% 30%, #141038 0%, #05051a 70%);
+}
+
+#game {
+  display: block;
+  background: #070722;
+  cursor: crosshair;
+  box-shadow: 0 0 60px rgba(68, 77, 255, 0.35), 0 0 120px rgba(196, 77, 255, 0.18);
+}
+
+#selftest-result {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
